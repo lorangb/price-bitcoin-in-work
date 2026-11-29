@@ -100,7 +100,7 @@ for col, items, start in [(0.075, k1, 1), (0.53, k2, 8)]:
         fig.text(col, 0.215 - j*0.027, f'{start+j:>2}', fontsize=9.5, color='white', fontweight='bold', bbox=dict(boxstyle='circle,pad=.2', fc='#6b6253', ec='none'))
         fig.text(col+0.022, 0.215 - j*0.027, f'{lab}  ·  block {"" if h in EXACT else "≈"}{h:,}', fontsize=9.6, color='#333', va='bottom')
 fig.text(0.075, 0.012, 'Data: block headers 0–978,074 via mempool.space. Trend, floor and projections are estimates; fees held near recent levels. Not investment advice.', fontsize=8.5, color='#666')
-fig.savefig('../proposal/hero_work_per_bitcoin.png', facecolor=BG); plt.close(fig)
+fig.savefig('../proposal/hero_detailed.png', facecolor=BG); plt.close(fig)
 
 # ---------------- ROBUSTNESS ----------------
 fig, axs = plt.subplots(1, 3, figsize=(17.5, 6.2), dpi=160, gridspec_kw=dict(width_ratios=[0.95, 0.95, 1.2])); fig.patch.set_facecolor(BG)

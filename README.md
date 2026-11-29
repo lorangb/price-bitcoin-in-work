@@ -4,7 +4,7 @@
 
 This repo holds a research proposal and the code behind it. The idea is to measure what a bitcoin costs in the protocol's own unit, **work** (expected hashes, 2^256/(target+1) per block), instead of dollars. It also looks at what that measure can and can't say about the dollar price.
 
-- The write-up is `proposal/post.md`, with a rendered copy in `proposal/post.pdf`.
+- The write-up is `proposal/post.md`, a short plain-language post (about 1,000 words) with a method appendix. A rendered copy is in `proposal/post.pdf`.
 - It has three parts: the measurement (work per bitcoin earned), a **ratchet floor** with no fitted slope, and a **trend** line that guides but isn't a floor.
 - An appendix translates work into dollars using electricity and hardware cost bands.
 
@@ -35,7 +35,8 @@ pip install -r requirements.txt
 | 5 | `analysis/dtest.py` | `results/difficulty_walkforward.json` |
 | 6 | `analysis/model.py` | `results/model_results.json`: trend fit (WLS, HAC SE, 5th-percentile shift, projections) |
 | 7 | `analysis/ratchet_backtest.py` | `results/ratchet_results.json`: ratchet back-test, margins, projections, drawdown table |
-| 8 | `analysis/charts.py` | `proposal/hero_work_per_bitcoin.png`, `proposal/robustness.png` |
+| 8 | `analysis/charts.py` | Detailed charts: `proposal/hero_detailed.png` (full event timeline, fits) and `proposal/robustness.png` |
+| 8b | `analysis/charts_simple.py` | Charts used in the short post: `proposal/hero.png`, `proposal/drawdowns.png` |
 | 9 | `analysis/appendix.py` | `results/appendix_*.json/csv`: dollars-per-ZH cost model (sources in `results/appendix_sources.md`) |
 | 10 | `analysis/appendix_charts.py` | `proposal/appendix_*.png` |
 | 11 | `proposal/render.py` | `proposal/post.html`. To make the PDF, print it with headless Chrome: `chrome --headless --print-to-pdf=post.pdf post.html` |

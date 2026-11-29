@@ -11,7 +11,8 @@ $PY analysis/analysis.py > results/analysis_out.txt   # 4. fit comparison -> res
 $PY analysis/dtest.py               # 5. walk-forward of difficulty-trend forms -> results/difficulty_walkforward.json
 $PY analysis/model.py               # 6. trend fit (WLS, HAC SE, 5th pct) -> results/model_results.json
 $PY analysis/ratchet_backtest.py    # 7. ratchet floor back-test + drawdowns -> results/ratchet_results.json
-$PY analysis/charts.py              # 8. hero + robustness charts -> proposal/
+$PY analysis/charts.py              # 8. detailed hero + robustness charts -> proposal/
+$PY analysis/charts_simple.py       # 8b. simple hero + drawdown charts used in the post -> proposal/
 $PY analysis/appendix.py            # 9. dollars-per-ZH cost model -> results/appendix_*.{json,csv}
 $PY analysis/appendix_charts.py     # 10. appendix charts -> proposal/
 $PY proposal/render.py              # 11. proposal/post.html (PDF: print post.html with headless Chrome)
