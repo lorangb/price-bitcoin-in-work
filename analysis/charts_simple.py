@@ -80,7 +80,7 @@ print('ok', fl, RR['today'])
 d = g[g.h0 >= 105000].copy(); d['win'] = (d.hm//105000).astype(int); L = d.loc[d.groupby('win').zh.idxmin()]
 pb, pa = np.polyfit(np.log10(L.hm), np.log10(L.zh), 1)
 fig, ax = plt.subplots(figsize=(12, 7.8), dpi=160); fig.patch.set_facecolor(BG); ax.set_facecolor(BG)
-fig.subplots_adjust(left=0.1, right=0.96, top=0.84, bottom=0.15)
+fig.subplots_adjust(left=0.1, right=0.96, top=0.84, bottom=0.17)
 for h in [210000, 420000, 630000, 840000, 1050000]:
     ax.axvline(h, color='#d8d2c4', lw=1, zorder=0, ls='-' if h <= TIP else (0, (3, 3)))
 ax.text(210000, 2.2e-13, 'halvings', ha='left', va='bottom', fontsize=11, color='#9a917f')
@@ -98,12 +98,24 @@ ax.text(255000, 1e-11, 'lowest work per block of the prior\n~2 years ÷ reward. 
 ax.text(98000, 2e-7, 'lows of each\n105,000 blocks', color='#555', fontsize=11.5, ha='right', va='center')
 ax.annotate('', (L.hm.iloc[0]*0.97, L.zh.iloc[0]*2), xytext=(99000, 2e-7), arrowprops=dict(arrowstyle='-', color='#999', lw=.9))
 ax.scatter([TIP], [zn], s=80, color=INK, zorder=7)
-ax.annotate(f'Today: {zn:,.0f} ZH per bitcoin\nfloor: {RR["today"]["ratchet_floor_zh"]:,.0f} ZH, the closest ever', (TIP, zn), xytext=(300000, 3e3),
+# energy translation: work x that era's estimated fleet J/TH (estimate, not on-chain)
+EN = '#8c5a2b'; J_LO, J_MID, J_HI = 15.0, 19.0, 22.0; HOME_KWH = 10791   # EIA 2022 avg US residential customer
+gwh = lambda zh_, j: zh_*j/3600                      # ZH x J/TH -> GWh  (1e21 H x 1e-12 J/H / 3.6e12 J/GWh)
+jf_at = lambda h: float(np.interp(h, g.hm, g.jf))
+def efmt(kwh):
+    return f'≈ {kwh:,.0f} kWh' if kwh < 1e3 else (f'≈ {kwh/1e3:,.0f} MWh' if kwh < 1e6 else f'≈ {kwh/1e6:.1f} GWh')
+E_NOW = (gwh(zn, J_LO), gwh(zn, J_MID), gwh(zn, J_HI)); HOMES = E_NOW[1]*1e6/HOME_KWH
+ax.annotate(f'Today: {zn:,.0f} ZH per bitcoin\n≈ {E_NOW[1]:.0f} GWh ({E_NOW[0]:.1f}–{E_NOW[2]:.1f}): a year of\npower for ~{round(HOMES, -1):.0f} US homes\nfloor: {RR["today"]["ratchet_floor_zh"]:,.0f} ZH, the closest ever', (TIP, zn), xytext=(210000, 1.2e3),
             fontsize=13, ha='center', va='center', arrowprops=dict(arrowstyle='->', color='#444', lw=1.2, connectionstyle='arc3,rad=-0.15'),
             bbox=dict(boxstyle='round,pad=.4', fc='white', ec='#bbb'))
 EVL = [(55224, 'GPU mining\n2010', (70000, 1e-5)), (218661, 'First ASIC\nchips, 2013', (190000, 1e-3)),
        (689472, 'China bans\nmining, 2021', (560000, 1e-5)),
        (843000, 'Runes fee spike;\nminers sell\npower to AI, 2024', (900000, 1e-8))]
+for h, (tx, ty) in [(218661, (190000, 1e-3)), (689472, (560000, 1e-5))]:
+    ax.text(tx, ty/14, efmt(zh_at(h)*jf_at(h)/3600*1e6) + ' per bitcoin', color=EN, fontsize=11, style='italic', ha='center', va='center')
+ax.scatter([500458], [zh_at(500458)], s=28, color='white', edgecolor=INK, lw=1.2, zorder=6)
+ax.annotate(f'2017\n{efmt(zh_at(500458)*jf_at(500458)/3600*1e6)} per bitcoin', (500458, zh_at(500458)), xytext=(285000, 6e-1), fontsize=11, color=EN, style='italic',
+            ha='center', va='center', arrowprops=dict(arrowstyle='-', color='#999', lw=.9, shrinkA=10))
 for h, lab, (tx, ty) in EVL:
     ax.scatter([h], [zh_at(h)], s=28, color='white', edgecolor=INK, lw=1.2, zorder=6)
     ax.annotate(lab, (h, zh_at(h)), xytext=(tx, ty), fontsize=11.5, color='#444', ha='center', va='center',
@@ -121,7 +133,8 @@ for s in ['top', 'right']: ax.spines[s].set_visible(False)
 ax.grid(axis='y', color='#ebe6db', zorder=0)
 fig.text(0.1, 0.94, 'What a bitcoin costs, in work', fontsize=26, fontweight='bold', color=INK)
 fig.text(0.1, 0.895, 'Hashes the network spent per bitcoin earned, read from every block. 1 zettahash (ZH) = 10²¹ hashes.', fontsize=12.5, color='#444')
-fig.text(0.1, 0.035, 'The single power-law line fits the past lows but, tested out of sample, overshot later lows by 6–8× (see appendix). The ratchet floor is the testable rule.', fontsize=10, color='#666')
+fig.text(0.1, 0.058, 'The single power-law line fits the past lows but, tested out of sample, overshot later lows by 6–8× (see appendix). The ratchet floor is the testable rule.', fontsize=10, color='#666')
+fig.text(0.1, 0.035, 'Energy (italic) = work × each era’s estimated fleet efficiency (~19 J/TH today, 15–22); not on-chain. Homes: EIA 2022, 10,791 kWh/yr.', fontsize=10, color=EN)
 fig.text(0.1, 0.012, 'Data: block headers 0–978,074 (mempool.space). Dashed lines are projections, not forecasts. Not investment advice.', fontsize=9.5, color='#777')
 fig.savefig('../proposal/hero_powerlaw.png', facecolor=BG); plt.close(fig)
-print('powerlaw', pa, pb, len(L))
+print('powerlaw', pa, pb, len(L)); print('energy now GWh', E_NOW, 'homes', HOMES, [ (h, zh_at(h)*jf_at(h)/3600*1e6) for h in (218661, 500458, 689472)])

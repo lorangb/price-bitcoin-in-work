@@ -15,13 +15,13 @@ On my [Bitcoin page](https://bartlorang.com/bitcoin) I wrote that mining works "
 
 To add a block, miners must find a number that clears a target. The target fixes how many hashes (guesses) the network expects to spend. So every block header records its own cost.
 
-Add up that work and divide by the bitcoin miners earned (new coins plus fees). That gives **work per bitcoin**. Today it's about **198 zettahashes** per bitcoin. A zettahash is a billion trillion hashes.
+Add up that work and divide by the bitcoin miners earned (new coins plus fees). That gives **work per bitcoin**. Today it's about **198 zettahashes** per bitcoin. A zettahash is a billion trillion hashes. At today's estimated fleet efficiency, about 19 joules per terahash, that's roughly 1 gigawatt-hour of electricity (0.8–1.2 GWh), about what 100 US homes use in a year. Hashes stay the measure because they're exact and published in every block. The energy figure depends on an estimate of fleet efficiency, and that keeps falling.
 
 Three things make this a good unit:
 
 - **It's exact and public.** It's computed from the targets themselves, not estimated. Anyone with a node can recompute it.
 - **It's re-priced constantly.** Every 2,016 blocks, about two weeks, the network resets the target based on how much hashing showed up. That's a market price for work, written into the chain.
-- **It's energy.** You can't make a hash without spending electricity. A hash isn't a fixed amount of energy, because chips keep getting more efficient. But hashes are a ledger of energy spent. At today's efficiency, one bitcoin takes roughly a gigawatt-hour.
+- **It's energy.** You can't make a hash without spending electricity. A hash isn't a fixed amount of energy, because chips keep getting more efficient. But hashes are a ledger of energy spent.
 
 ## 2. In work, the cost ratchets up
 
@@ -103,6 +103,7 @@ I'd love to see others test this, break it and improve it. The code and data are
 **Dollar translation** (estimates, error bars of 2× or more)
 
 - **Electricity:** fleet joules per terahash (spec sheets before 2018, Cambridge CBECI fleet averages after; about 19 J/TH today) at 3–7¢ per kWh.
+- **Energy per bitcoin** = ZH × J/TH ÷ 3,600, in GWh. Today that's 198 × 19 ÷ 3,600 ≈ 1.04 GWh. The range of 0.8–1.2 GWh uses 15–22 J/TH: a July 2026 machine count by Luxor (≈16) and a bottom-up fleet count (≈21.5), both as reported by bitcoin-powerlaw.com. US homes use EIA's 2022 average of 10,791 kWh per residential customer, which gives about 100 homes (75–110).
 - **Hardware:** $/TH, weighted by when the fleet was bought, over a 2–3 year life.
 - **Overhead:** about 1.4× electricity plus hardware, from public miners' all-in costs (CoinShares).
 
@@ -133,5 +134,7 @@ The result is about $800 per ZH all-in today, against about $58 million in mid-2
 - Sterman, J. D. (1989). Modeling managerial behavior: misperceptions of feedback in a dynamic decision making experiment. *Management Science* 35(3), 321–339. [doi:10.1287/mnsc.35.3.321](https://doi.org/10.1287/mnsc.35.3.321)
 - PlanC (2026). [Power Law of Lows with 105,000-block half epochs](https://x.com/therealplanc/status/2126989746366738486)
 - Cambridge Centre for Alternative Finance. [CBECI methodology](https://ccaf.io/cbnsi/cbeci/methodology)
+- Bechtold, J. (2026). [Bitcoin hashrate forecast](https://bitcoin-powerlaw.com/en/magazin/hashrate-forecast): CBECI and measured fleet J/TH, 2018–2026
+- U.S. EIA. [How much electricity does an American home use?](https://www.eia.gov/tools/faqs/faq.php?id=97&t=3) 10,791 kWh in 2022
 - CoinShares. [Bitcoin mining reports, 2024–2026](https://coinshares.com/insights/research-data/2024-mining-report/)
 - Full dollar-input sources: `results/appendix_sources.md` in the repo.
