@@ -1,0 +1,507 @@
+{
+ "summary": {
+  "k_other": 1.420694268953485,
+  "slope_work_lows": 12.171539057983743,
+  "slope_price_lows": 5.510027059068407,
+  "gap": 6.661511998915336,
+  "slope_work_at_price_lows": 12.268637972246712,
+  "slope_usd_zh_at_price_lows": -5.113038636695245,
+  "slope_usd_zh_elec_all": -4.62795147892952,
+  "slope_usd_zh_allin_all": -5.490464524641459,
+  "slope_usd_zh_capex_all": -5.909435479735127,
+  "share_gap_explained_allin": 0.8242069556484244,
+  "share_gap_explained_elec": 0.6947298871011669,
+  "share_gap_explained_at_lows": 0.7565221171003595,
+  "implied_slope_allin": 6.681074533342284,
+  "today": {
+   "date": "2026-11-28",
+   "zh_btc": 197.88114163776643,
+   "jth": 19.0,
+   "elec_lo": 158.33333333333331,
+   "elec_hi": 369.44444444444446,
+   "cap_lo": 238.42287843381382,
+   "cap_hi": 372.33509763323065,
+   "allin_mid": 791.982691637215,
+   "allin_hi": 1053.8419442566935,
+   "btc_elec_lo": 31331.180759313014,
+   "btc_elec_hi": 73106.08843839704,
+   "btc_allin_mid": 156718.43917852323,
+   "btc_allin_hi": 208535.44703527793,
+   "price": 60500.92,
+   "price_date": "2026-11-27"
+  },
+  "first": {
+   "date": "2010-01-05",
+   "elec_mid": 65979187.33465609,
+   "allin_mid": 162976301.48493135
+  }
+ },
+ "lows": [
+  {
+   "win": 105000,
+   "price_low": 0.45,
+   "price_low_h": 105068.3791545796,
+   "price_low_date": "2011-01-29",
+   "work_low_zh": 2.233087924783165e-09,
+   "work_low_h": 107855.5,
+   "zh_at_price_low": 1.8907656273597808e-09,
+   "elec_lo_at": 3114404.7619047617,
+   "allin_mid_at": 18055762.182971127,
+   "allin_hi_at": 23678375.901962414,
+   "usd_zh_mid_at": 18055762.182971127,
+   "implied_elec_lo_btc": 0.005888609473495145,
+   "implied_allin_mid_btc": 0.034139214511344405,
+   "implied_allin_hi_btc": 0.04477025926713468,
+   "price_over_allin_mid": 13.181322606308523,
+   "price_over_elec_lo": 76.41872024719369
+  },
+  {
+   "win": 210000,
+   "price_low": 12.45,
+   "price_low_h": 210043.23569330515,
+   "price_low_date": "2012-11-29",
+   "work_low_zh": 5.039563524717814e-07,
+   "work_low_h": 218735.5,
+   "zh_at_price_low": 2.934118079743556e-07,
+   "elec_lo_at": 192250.99206349207,
+   "allin_mid_at": 8149401.530762078,
+   "allin_hi_at": 10229427.118600477,
+   "usd_zh_mid_at": 8149401.530762078,
+   "implied_elec_lo_btc": 0.056408711166212704,
+   "implied_allin_mid_btc": 2.3911306370498826,
+   "implied_allin_hi_btc": 3.001434705410469,
+   "price_over_allin_mid": 5.206741868089859,
+   "price_over_elec_lo": 220.71059137151875
+  },
+  {
+   "win": 315000,
+   "price_low": 172.0,
+   "price_low_h": 338985.169717767,
+   "price_low_date": "2015-01-15",
+   "work_low_zh": 0.0040857760453531,
+   "work_low_h": 317519.5,
+   "zh_at_price_low": 0.007522574308063,
+   "elec_lo_at": 7460.3848379629635,
+   "allin_mid_at": 31423.519110797355,
+   "allin_hi_at": 41694.828947628834,
+   "usd_zh_mid_at": 31423.519110797355,
+   "implied_elec_lo_btc": 56.12129931032294,
+   "implied_allin_mid_btc": 236.38575753181087,
+   "implied_allin_hi_btc": 313.6524490205141,
+   "price_over_allin_mid": 0.7276242096643815,
+   "price_over_elec_lo": 3.064790055000782
+  },
+  {
+   "win": 420000,
+   "price_low": 530.74,
+   "price_low_h": 423453.41479868774,
+   "price_low_date": "2016-08-03",
+   "work_low_zh": 0.0668965255939988,
+   "work_low_h": 424367.5,
+   "zh_at_price_low": 0.0668965255939988,
+   "elec_lo_at": 1552.9253472222222,
+   "allin_mid_at": 9078.068605152872,
+   "allin_hi_at": 10766.574313599445,
+   "usd_zh_mid_at": 9078.068605152872,
+   "implied_elec_lo_btc": 103.88531023602087,
+   "implied_allin_mid_btc": 607.2912487886862,
+   "implied_allin_hi_btc": 720.2464141293955,
+   "price_over_allin_mid": 0.8739463989619863,
+   "price_over_elec_lo": 5.10890325873978
+  },
+  {
+   "win": 525000,
+   "price_low": 3231.91,
+   "price_low_h": 554048.6628757027,
+   "price_low_date": "2018-12-16",
+   "work_low_zh": 1.6779062488621044,
+   "work_low_h": 527183.5,
+   "zh_at_price_low": 1.9121519108958835,
+   "elec_lo_at": 963.469742063492,
+   "allin_mid_at": 2817.1218885768358,
+   "allin_hi_at": 3830.1245503954165,
+   "usd_zh_mid_at": 2817.1218885768358,
+   "implied_elec_lo_btc": 1842.3005083770704,
+   "implied_allin_mid_btc": 5386.765002468816,
+   "implied_allin_hi_btc": 7323.779978007832,
+   "price_over_allin_mid": 0.5999723393388756,
+   "price_over_elec_lo": 1.754279492028731
+  },
+  {
+   "win": 630000,
+   "price_low": 8730.73,
+   "price_low_h": 631615.1441180047,
+   "price_low_date": "2020-05-25",
+   "work_low_zh": 9.119139127068992,
+   "work_low_h": 634031.5,
+   "zh_at_price_low": 9.249159478762635,
+   "elec_lo_at": 553.0558449074074,
+   "allin_mid_at": 1846.4948469656113,
+   "allin_hi_at": 2502.3034883782043,
+   "usd_zh_mid_at": 1846.4948469656113,
+   "implied_elec_lo_btc": 5115.301710210425,
+   "implied_allin_mid_btc": 17078.525316298346,
+   "implied_allin_hi_btc": 23144.204028274078,
+   "price_over_allin_mid": 0.5112109996797034,
+   "price_over_elec_lo": 1.7067869100610389
+  },
+  {
+   "win": 735000,
+   "price_low": 15759.61,
+   "price_low_h": 764158.1003549716,
+   "price_low_date": "2022-11-22",
+   "work_low_zh": 18.73584703296026,
+   "work_low_h": 746927.5,
+   "zh_at_price_low": 24.66408383708669,
+   "elec_lo_at": 364.049396494709,
+   "allin_mid_at": 1751.5231427893355,
+   "allin_hi_at": 2403.8816068162077,
+   "usd_zh_mid_at": 1751.5231427893355,
+   "implied_elec_lo_btc": 8978.944835986316,
+   "implied_allin_mid_btc": 43199.71363635373,
+   "implied_allin_hi_btc": 59289.53748494561,
+   "price_over_allin_mid": 0.3648082052733299,
+   "price_over_elec_lo": 1.7551739416905376
+  },
+  {
+   "win": 840000,
+   "price_low": 53951.72,
+   "price_low_h": 860196.0403751358,
+   "price_low_date": "2024-09-07",
+   "work_low_zh": 54.43281292849676,
+   "work_low_h": 840335.5,
+   "zh_at_price_low": 121.013495722772,
+   "elec_lo_at": 231.7400793650793,
+   "allin_mid_at": 899.0046116560261,
+   "allin_hi_at": 1182.8138346491583,
+   "usd_zh_mid_at": 899.0046116560261,
+   "implied_elec_lo_btc": 28043.67710304087,
+   "implied_allin_mid_btc": 108791.69072738882,
+   "implied_allin_hi_btc": 143136.43692015146,
+   "price_over_allin_mid": 0.49591765363030066,
+   "price_over_elec_lo": 1.9238461419223027
+  },
+  {
+   "win": 945000,
+   "price_low": 58534.28,
+   "price_low_h": 956117.7627398869,
+   "price_low_date": "2026-07-01",
+   "work_low_zh": 170.5829088948786,
+   "work_low_h": 954575.5,
+   "zh_at_price_low": 182.67238294731408,
+   "elec_lo_at": 158.37392526455028,
+   "allin_mid_at": 799.3222741639765,
+   "allin_hi_at": 1071.73049013385,
+   "usd_zh_mid_at": 799.3222741639765,
+   "implied_elec_lo_btc": 28930.542324795228,
+   "implied_allin_mid_btc": 146014.1045643999,
+   "implied_allin_hi_btc": 195775.56251004327,
+   "price_over_allin_mid": 0.400880998274953,
+   "price_over_elec_lo": 2.023269365048597
+  }
+ ],
+ "filings": [
+  {
+   "start": "2021-01-01",
+   "end": "2021-12-31",
+   "usd_per_btc": 11939,
+   "series": "Riot cost to mine ex-depreciation (2021 method)",
+   "source": "Riot FY2022 release",
+   "zh_per_btc": 12.981476039380377,
+   "height": 689471.5,
+   "usd_per_zh": 919.6951073808602,
+   "model_elec_mid": 970.8264440035273,
+   "model_cap_mid": 597.4030188594264
+  },
+  {
+   "start": "2022-01-01",
+   "end": "2022-12-31",
+   "usd_per_btc": 8461,
+   "series": "Riot cost to mine ex-miner depreciation",
+   "source": "Riot FY2024 release",
+   "zh_per_btc": 20.441164081902876,
+   "height": 742895.5,
+   "usd_per_zh": 413.91967532273543,
+   "model_elec_mid": 695.1377865961199,
+   "model_cap_mid": 675.2033647788123
+  },
+  {
+   "start": "2023-01-01",
+   "end": "2023-12-31",
+   "usd_per_btc": 3831,
+   "series": "Riot cost to mine ex-miner depreciation",
+   "source": "Riot FY2024 release",
+   "zh_per_btc": 33.514012426756075,
+   "height": 797327.5,
+   "usd_per_zh": 114.31039504364158,
+   "model_elec_mid": 498.62950562169317,
+   "model_cap_mid": 519.9281051913661
+  },
+  {
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "usd_per_btc": 32216,
+   "series": "Riot cost to mine ex-miner depreciation",
+   "source": "Riot FY2024 release",
+   "zh_per_btc": 86.78433827063793,
+   "height": 850751.5,
+   "usd_per_zh": 371.2190545203449,
+   "model_elec_mid": 403.48896329365084,
+   "model_cap_mid": 258.2585208249818
+  },
+  {
+   "start": "2022-01-01",
+   "end": "2022-12-31",
+   "usd_per_btc": 24561,
+   "series": "Riot incl. miner depreciation",
+   "source": "Riot FY2024 release",
+   "zh_per_btc": 20.441164081902876,
+   "height": 742895.5,
+   "usd_per_zh": 1201.546051956235,
+   "model_elec_mid": 695.1377865961199,
+   "model_cap_mid": 675.2033647788123
+  },
+  {
+   "start": "2023-01-01",
+   "end": "2023-12-31",
+   "usd_per_btc": 36521,
+   "series": "Riot incl. miner depreciation",
+   "source": "Riot FY2024 release",
+   "zh_per_btc": 33.514012426756075,
+   "height": 797327.5,
+   "usd_per_zh": 1089.723293497477,
+   "model_elec_mid": 498.62950562169317,
+   "model_cap_mid": 519.9281051913661
+  },
+  {
+   "start": "2024-01-01",
+   "end": "2024-12-31",
+   "usd_per_btc": 64421,
+   "series": "Riot incl. miner depreciation",
+   "source": "Riot FY2024 release",
+   "zh_per_btc": 86.78433827063793,
+   "height": 850751.5,
+   "usd_per_zh": 742.3113580598193,
+   "model_elec_mid": 403.48896329365084,
+   "model_cap_mid": 258.2585208249818
+  },
+  {
+   "start": "2023-07-01",
+   "end": "2023-09-30",
+   "usd_per_btc": 25000,
+   "series": "CoinShares listed-miner cash cost",
+   "source": "CoinShares 2024 Mining Report",
+   "zh_per_btc": 35.95826034961118,
+   "height": 803375.5,
+   "usd_per_zh": 695.2505420710745,
+   "model_elec_mid": 486.57490079365084,
+   "model_cap_mid": 495.91500837148277
+  },
+  {
+   "start": "2024-01-01",
+   "end": "2024-03-31",
+   "usd_per_btc": 47200,
+   "series": "CoinShares listed-miner cash cost",
+   "source": "CoinShares (via LinkedIn summary, Nov 2024)",
+   "zh_per_btc": 49.85741892523175,
+   "height": 830591.5,
+   "usd_per_zh": 946.699629011744,
+   "model_elec_mid": 434.16873346560845,
+   "model_cap_mid": 315.6318967660108
+  },
+  {
+   "start": "2024-04-01",
+   "end": "2024-06-30",
+   "usd_per_btc": 49500,
+   "series": "CoinShares listed-miner cash cost",
+   "source": "CoinShares Q3 2024 report",
+   "zh_per_btc": 83.31554133612029,
+   "height": 843695.5,
+   "usd_per_zh": 594.1268484387793,
+   "model_elec_mid": 413.47360008818345,
+   "model_cap_mid": 271.9619753646425
+  },
+  {
+   "start": "2024-07-01",
+   "end": "2024-09-30",
+   "usd_per_btc": 55950,
+   "series": "CoinShares listed-miner cash cost",
+   "source": "CoinShares Q3 2024 report",
+   "zh_per_btc": 116.74530726238368,
+   "height": 856799.5,
+   "usd_per_zh": 479.248385326984,
+   "model_elec_mid": 389.6370012125221,
+   "model_cap_mid": 249.45856442250277
+  },
+  {
+   "start": "2025-04-01",
+   "end": "2025-06-30",
+   "usd_per_btc": 74600,
+   "series": "CoinShares listed-miner cash cost",
+   "source": "CoinShares Q4 2025 report",
+   "zh_per_btc": 167.12067084282629,
+   "height": 897119.5,
+   "usd_per_zh": 446.38403869357273,
+   "model_elec_mid": 326.9241209215168,
+   "model_cap_mid": 256.83524009411974
+  },
+  {
+   "start": "2025-10-01",
+   "end": "2025-12-31",
+   "usd_per_btc": 79995,
+   "series": "CoinShares listed-miner cash cost",
+   "source": "CoinShares Q1 2026 report",
+   "zh_per_btc": 205.5381092463092,
+   "height": 923327.5,
+   "usd_per_zh": 389.19789762265924,
+   "model_elec_mid": 296.1341903659613,
+   "model_cap_mid": 289.3381626882131
+  },
+  {
+   "start": "2024-04-01",
+   "end": "2024-06-30",
+   "usd_per_btc": 96100,
+   "series": "CoinShares listed-miner all-in",
+   "source": "CoinShares (via LinkedIn summary, Nov 2024)",
+   "zh_per_btc": 83.31554133612029,
+   "height": 843695.5,
+   "usd_per_zh": 1153.4462653528626,
+   "model_elec_mid": 413.47360008818345,
+   "model_cap_mid": 271.9619753646425
+  },
+  {
+   "start": "2024-07-01",
+   "end": "2024-09-30",
+   "usd_per_btc": 106000,
+   "series": "CoinShares listed-miner all-in",
+   "source": "CoinShares Q3 2024 report",
+   "zh_per_btc": 116.74530726238368,
+   "height": 856799.5,
+   "usd_per_zh": 907.9594074112656,
+   "model_elec_mid": 389.6370012125221,
+   "model_cap_mid": 249.45856442250277
+  },
+  {
+   "start": "2025-04-01",
+   "end": "2025-06-30",
+   "usd_per_btc": 137800,
+   "series": "CoinShares listed-miner all-in",
+   "source": "CoinShares Q4 2025 report",
+   "zh_per_btc": 167.12067084282629,
+   "height": 897119.5,
+   "usd_per_zh": 824.5538945304869,
+   "model_elec_mid": 326.9241209215168,
+   "model_cap_mid": 256.83524009411974
+  }
+ ],
+ "capex_anchors": [
+  {
+   "date": "2009-06-01",
+   "usd_per_th": 25000000.0,
+   "label": "CPU (Core 2 Quad, ~0.02-0.06 MH/s per $)",
+   "source": "Bitcoin Wiki non-specialized hardware"
+  },
+  {
+   "date": "2010-09-01",
+   "usd_per_th": 500000.0,
+   "label": "GPU (Radeon HD 5870, ~1.65-2.34 MH/s per $)",
+   "source": "Bitcoin Wiki non-specialized hardware"
+  },
+  {
+   "date": "2011-12-01",
+   "usd_per_th": 1000000.0,
+   "label": "GPU HD 6990 (~0.9-1.1) / FPGA Icarus, ModMiner, X6500 (~0.66-0.75 MH/s per $)",
+   "source": "Bitcoin Wiki"
+  },
+  {
+   "date": "2013-02-01",
+   "usd_per_th": 19592.760180995476,
+   "label": "Avalon Batch 1, 66.3 GH/s, $1,299",
+   "source": "Bitcoin Wiki mining hardware comparison"
+  },
+  {
+   "date": "2014-12-01",
+   "usd_per_th": 320.34632034632034,
+   "label": "Antminer S5, 1.155 TH/s, $370",
+   "source": "Bitcoin Wiki mining hardware comparison"
+  },
+  {
+   "date": "2015-09-01",
+   "usd_per_th": 375.10288065843616,
+   "label": "Antminer S7, 4.86 TH/s, $1,823",
+   "source": "Bitcoin Wiki mining hardware comparison"
+  },
+  {
+   "date": "2016-06-01",
+   "usd_per_th": 150.0,
+   "label": "Antminer S9 launch, 14 TH/s, $2,100",
+   "source": "CriptoNoticias 1 Jun 2016"
+  },
+  {
+   "date": "2018-12-01",
+   "usd_per_th": 14.814814814814815,
+   "label": "S9 secondhand < $200 (resale)",
+   "source": "MinerUpdate"
+  },
+  {
+   "date": "2019-04-01",
+   "usd_per_th": 44.64150943396226,
+   "label": "Antminer S17 Pro launch, 53 TH/s, $2,366",
+   "source": "ForkLog Apr 2019"
+  },
+  {
+   "date": "2020-03-23",
+   "usd_per_th": 26.545454545454547,
+   "label": "S19 Pro launch, 110 TH/s, ~$2,920",
+   "source": "Cointelegraph 23 Mar 2020"
+  },
+  {
+   "date": "2020-11-15",
+   "usd_per_th": 28,
+   "label": "Luxor rig index, top tier $28/TH",
+   "source": "The Block 17 Dec 2020"
+  },
+  {
+   "date": "2020-12-17",
+   "usd_per_th": 35,
+   "label": "Luxor rig index $35/TH",
+   "source": "The Block 17 Dec 2020"
+  },
+  {
+   "date": "2021-05-07",
+   "usd_per_th": 119.25,
+   "label": "Hashrate Index <38 J/TH peak",
+   "source": "Cointelegraph (Hashrate Index)"
+  },
+  {
+   "date": "2022-12-25",
+   "usd_per_th": 15.71,
+   "label": "Hashrate Index <38 J/TH",
+   "source": "Cointelegraph (Hashrate Index)"
+  },
+  {
+   "date": "2023-10-01",
+   "usd_per_th": 17.0,
+   "label": "S21 launch $14-19.6/TH",
+   "source": "Hashrate Index blog"
+  },
+  {
+   "date": "2026-01-01",
+   "usd_per_th": 30.0,
+   "label": "S23 Hyd listed ~$30/TH",
+   "source": "Bull Miners (citing Bitmain)"
+  },
+  {
+   "date": "2026-03-16",
+   "usd_per_th": 21.15,
+   "label": "Hashrate Index <14 J/TH band launch",
+   "source": "Bull Miners (citing Hashrate Index)"
+  },
+  {
+   "date": "2026-09-01",
+   "usd_per_th": 18.38,
+   "label": "Hashrate Index <14 J/TH",
+   "source": "Bull Miners (citing Hashrate Index)"
+  }
+ ]
+}

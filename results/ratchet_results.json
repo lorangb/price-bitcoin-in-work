@@ -1,0 +1,109 @@
+{
+ "backtest": [
+  {
+   "lookback": 52500,
+   "horizon": 105000,
+   "starts": 328,
+   "starts_with_breach": 6,
+   "mean_breach_pct": 0.045699749450324685,
+   "worst_min_gap_dex": -0.023056343022509584,
+   "worst_at": 687456,
+   "median_min_gap_dex": 0.3834637501554029
+  },
+  {
+   "lookback": 52500,
+   "horizon": 210000,
+   "starts": 275,
+   "starts_with_breach": 2,
+   "mean_breach_pct": 0.0137221269296741,
+   "worst_min_gap_dex": -0.023056343022509584,
+   "worst_at": 687456,
+   "median_min_gap_dex": 0.4426975615424358
+  },
+  {
+   "lookback": 105000,
+   "horizon": 105000,
+   "starts": 328,
+   "starts_with_breach": 0,
+   "mean_breach_pct": 0.0,
+   "worst_min_gap_dex": 0.1882259406709721,
+   "worst_at": 693504,
+   "median_min_gap_dex": 0.9906723724917849
+  },
+  {
+   "lookback": 105000,
+   "horizon": 210000,
+   "starts": 275,
+   "starts_with_breach": 0,
+   "mean_breach_pct": 0.0,
+   "worst_min_gap_dex": 0.1882259406709721,
+   "worst_at": 693504,
+   "median_min_gap_dex": 1.1016281065291122
+  }
+ ],
+ "margin_history": {
+  "min": 0.12151359751209592,
+  "median": 0.8054747794385793,
+  "today": 0.1455831298379893,
+  "lowest_5": [
+   {
+    "c": 975744,
+    "margin_dex": 0.12151359751209592
+   },
+   {
+    "c": 977760,
+    "margin_dex": 0.1455831298379893
+   },
+   {
+    "c": 963648,
+    "margin_dex": 0.15597678286894096
+   },
+   {
+    "c": 969696,
+    "margin_dex": 0.1616831275343953
+   },
+   {
+    "c": 965664,
+    "margin_dex": 0.16179479768651664
+   }
+  ]
+ },
+ "today": {
+  "zh_per_btc": 197.88114163776643,
+  "ratchet_floor_zh": 147.28759708111778,
+  "projections": {
+   "1050000": 292.03255711389204,
+   "1260000": 574.1534591689168,
+   "1470000": 1110.6124648016173,
+   "2028636": 3711.4541602608215
+  }
+ },
+ "min_ratio_difficulty_105k_later": 1.3263948013692903,
+ "drawdowns": [
+  {
+   "window": "2011-01..2011-12",
+   "price_drawdown": -0.9319526627218935,
+   "difficulty_drawdown": -0.3686435125679808
+  },
+  {
+   "window": "2013-06..2015-06",
+   "price_drawdown": -0.8487114082153224,
+   "difficulty_drawdown": -0.06137571964797128
+  },
+  {
+   "window": "2017-06..2019-03",
+   "price_drawdown": -0.8323689438223227,
+   "difficulty_drawdown": -0.3150311655393271
+  },
+  {
+   "window": "2021-01..2023-01",
+   "price_drawdown": -0.7667391381893152,
+   "difficulty_drawdown": -0.4541113915343178
+  },
+  {
+   "window": "2024-06..2026-12",
+   "price_drawdown": -0.5308876626626065,
+   "difficulty_drawdown": -0.1990097763980886
+  }
+ ]
+}

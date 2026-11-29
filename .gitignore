@@ -1,0 +1,15 @@
+# Large, rebuildable inputs (see run_all.sh)
+data/blocks.jsonl
+data/hashwork_blocks.csv
+# Rendered HTML (rebuild with proposal/render.py); the PDF is committed
+proposal/post.html
+# Scratch / backups / review notes
+*.bak
+*_prev*
+redteam.md
+review_notes.md
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.env

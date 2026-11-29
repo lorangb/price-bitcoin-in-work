@@ -1,0 +1,156 @@
+{
+ "fee_now": 0.019741220757369612,
+ "quad_params": [
+  -62.91036287039732,
+  19.146846482540287,
+  -0.7628258587656248
+ ],
+ "quad_q05": -1.0827740188442412,
+ "difficulty_slope_now_quad": 10.007625588010386,
+ "turning_point_block": 3547691743447.3706,
+ "recent_params": [
+  -11.195124690768957,
+  5.854678959650179
+ ],
+ "recent_q05": -0.11257814466752514,
+ "recent_slope": 5.854678959650179,
+ "recent_slope_hac_se": 0.24448143158692795,
+ "floor_now_quad": 67.97365381782225,
+ "floor_now_recent": 184.67813802584234,
+ "zh_now": 197.88114163776643,
+ "breach_pct_quad": 4.902417904482782,
+ "projections": [
+  {
+   "block": 1050000,
+   "year": 2028.3,
+   "fees": "flat 0.02",
+   "subsidy": 1.5625,
+   "flat_difficulty": 393.84753211126167,
+   "recent_slope": 556.1024024190874,
+   "decaying_slope": 274.3716346014707,
+   "hashrate_x_recent": 1.4119738149380832,
+   "hashrate_x_quad": 0.6966442905727308
+  },
+  {
+   "block": 1050000,
+   "year": 2028.3,
+   "fees": "0.25 BTC",
+   "subsidy": 1.5625,
+   "flat_difficulty": 343.8134068965517,
+   "recent_slope": 485.4555277625836,
+   "decaying_slope": 239.51564693684188,
+   "hashrate_x_recent": 1.4119738149380832,
+   "hashrate_x_quad": 0.6966442905727308
+  },
+  {
+   "block": 1260000,
+   "year": 2032.3,
+   "fees": "flat 0.02",
+   "subsidy": 0.78125,
+   "flat_difficulty": 777.988302307203,
+   "recent_slope": 3194.33518440132,
+   "decaying_slope": 3295.299483145478,
+   "hashrate_x_recent": 4.10589102037678,
+   "hashrate_x_quad": 4.235667134548083
+  },
+  {
+   "block": 1260000,
+   "year": 2032.3,
+   "fees": "0.25 BTC",
+   "subsidy": 0.78125,
+   "flat_difficulty": 604.2781090909091,
+   "recent_slope": 2481.1000619266238,
+   "decaying_slope": 2559.520926803225,
+   "hashrate_x_recent": 4.10589102037678,
+   "hashrate_x_quad": 4.235667134548083
+  },
+  {
+   "block": 1470000,
+   "year": 2036.3,
+   "fees": "flat 0.02",
+   "subsidy": 0.390625,
+   "flat_difficulty": 1518.5504275909846,
+   "recent_slope": 15374.060901672883,
+   "decaying_slope": 29085.43438640916,
+   "hashrate_x_recent": 10.124168827282318,
+   "hashrate_x_quad": 19.153420168304876
+  },
+  {
+   "block": 1470000,
+   "year": 2036.3,
+   "fees": "0.25 BTC",
+   "subsidy": 0.390625,
+   "flat_difficulty": 972.7403707317072,
+   "recent_slope": 9848.187738400997,
+   "decaying_slope": 18631.305035297046,
+   "hashrate_x_recent": 10.124168827282318,
+   "hashrate_x_quad": 19.153420168304876
+  },
+  {
+   "block": 1680000,
+   "year": 2040.3,
+   "fees": "flat 0.02",
+   "subsidy": 0.1953125,
+   "flat_difficulty": 2897.7029451309554,
+   "recent_slope": 64111.72654285576,
+   "decaying_slope": 202507.49535169805,
+   "hashrate_x_recent": 22.125016869166476,
+   "hashrate_x_quad": 69.8855262897026
+  },
+  {
+   "block": 1680000,
+   "year": 2040.3,
+   "fees": "0.25 BTC",
+   "subsidy": 0.1953125,
+   "flat_difficulty": 1399.3808842105263,
+   "recent_slope": 30961.32566954699,
+   "decaying_slope": 97796.46957280202,
+   "hashrate_x_recent": 22.125016869166476,
+   "hashrate_x_quad": 69.8855262897026
+  },
+  {
+   "block": 1890000,
+   "year": 2044.3,
+   "fees": "flat 0.02",
+   "subsidy": 0.09765625,
+   "flat_difficulty": 5308.136503961957,
+   "recent_slope": 234049.26954120278,
+   "decaying_slope": 1150572.1904038892,
+   "hashrate_x_recent": 44.09254912086568,
+   "hashrate_x_quad": 216.75633050226006
+  },
+  {
+   "block": 1890000,
+   "year": 2044.3,
+   "fees": "0.25 BTC",
+   "subsidy": 0.09765625,
+   "flat_difficulty": 1792.465402247191,
+   "recent_slope": 79034.36879603652,
+   "decaying_slope": 388528.22314335866,
+   "hashrate_x_recent": 44.09254912086568,
+   "hashrate_x_quad": 216.75633050226006
+  },
+  {
+   "block": 2028636,
+   "year": 2046.9,
+   "fees": "flat 0.02",
+   "subsidy": 0.09765625,
+   "flat_difficulty": 5308.136503961957,
+   "recent_slope": 354236.8420152792,
+   "decaying_slope": 2261686.37383962,
+   "hashrate_x_recent": 66.73468961298927,
+   "hashrate_x_quad": 426.07916585255725
+  },
+  {
+   "block": 2028636,
+   "year": 2046.9,
+   "fees": "0.25 BTC",
+   "subsidy": 0.09765625,
+   "flat_difficulty": 1792.465402247191,
+   "recent_slope": 119619.62226098827,
+   "decaying_slope": 763732.1634090516,
+   "hashrate_x_recent": 66.73468961298927,
+   "hashrate_x_quad": 426.07916585255725
+  }
+ ]
+}
