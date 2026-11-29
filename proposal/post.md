@@ -7,7 +7,7 @@ author: Bart Lorang
 
 **TL;DR.** Every bitcoin block records how much work, meaning hashes, the network spent to produce it. Divide that by the coins the block paid out and you get what a bitcoin costs in the protocol's own unit. Anyone can check it. Measured this way, the cost climbs and rarely gives much back. In every bust, work fell far less than the dollar price. A simple rule, the "ratchet floor," has never been broken since 2013, and today we're closer to it than ever. That makes now a live test. Dollars are a translation: work times the falling dollar cost of a hash. One honest limit: price leads and work follows. The cost is sticky. It doesn't cause the price.
 
-![What a bitcoin costs, in work](hero.png)
+![What a bitcoin costs, in work](hero_powerlaw.png)
 
 On my [Bitcoin page](https://bartlorang.com/bitcoin) I wrote that mining works "much like mining gold, which acts as a kind of price floor." Here is a sharper, testable version of that idea.
 
@@ -31,7 +31,7 @@ Dollar charts of bitcoin are violent. Work charts aren't. In every bust, work pe
 
 The reason is sunk cost. Once a machine is bought, it keeps running until the price falls below its power bill, not its full cost. So work holds up when price collapses. Since the first ASIC chips (mining-only hardware) arrived in 2013, work per block has never been lower two years later.
 
-That suggests a simple rule, which I call the **ratchet floor**: take the lowest work per block of the past two years and divide by the current reward. Nothing is fitted to the data.
+On the log-log chart above, the lows of each 105,000 blocks line up almost on a straight line, a power law. But when I tested that line out of sample, it overshot later lows by 6–8×. So it isn't a floor. A simpler rule works better. I call it the **ratchet floor**: take the lowest work per block of the past two years and divide by the current reward. Nothing is fitted to the data.
 
 - **It has never been breached.** I tested it from every two-week period since 2013. Work per bitcoin never fell below it. Those tests overlap, though. It's closer to seven independent two-year tests.
 - **Today is the closest it has ever been.** Work per bitcoin is about 198 ZH. The floor is about 147 ZH. Work is only 1.3–1.4× above it.
@@ -69,7 +69,7 @@ Publish the ratchet floor. Recompute it from block headers every two weeks. Keep
 
 Dollar charts mix two stories: what a coin costs to make, and what dollars are worth. Pricing in work removes the second. What's left is a market that re-prices a coin's cost every two weeks and a protocol that halves supply every four years, with miners hunting for the cheapest energy. If bitcoin's cost is anchored in energy, the next step is to flip it and price energy in sats. That's a post for another day.
 
-I'd love to see others test this, break it and improve it. The code and data are at github.com/lorangb/price-bitcoin-in-work (private for now).
+I'd love to see others test this, break it and improve it. The code and data are at [github.com/lorangb/price-bitcoin-in-work](https://github.com/lorangb/price-bitcoin-in-work).
 
 *This is a research proposal for discussion, not investment advice. Projections and dollar figures are estimates.*
 
@@ -122,7 +122,7 @@ The result is about $800 per ZH all-in today, against about $58 million in mid-2
 | Halving 4 + Runes fee spike | 840,000 | [CoinDesk, 20 Apr 2024](https://www.coindesk.com/tech/2024/04/20/bitcoin-blockchain-has-fourth-halving-in-15-year-history-in-show-of-monetary-policy-set-by-code) |
 | Miners sell power to AI | ≈846,263 | [Core Scientific–CoreWeave, 3 Jun 2024](https://investors.corescientific.com/news-events/press-releases/detail/74/core-scientific-to-provide-approximately-200-mw-of-infrastructure-to-host-coreweaves-high-performance-computing-services-capturing-significant-ai-compute-opportunity) |
 
-**Data and code:** block headers 0–978,074 from mempool.space. The repo (github.com/lorangb/price-bitcoin-in-work, private) has every script, the result files, the detailed charts (the full event timeline, robustness and the dollar build) and the dollar sources.
+**Data and code:** block headers 0–978,074 from mempool.space. The [repo](https://github.com/lorangb/price-bitcoin-in-work) has every script, the result files, the detailed charts (a linear-axis version of the hero chart, the full event timeline, robustness and the dollar build) and the dollar sources.
 
 ## References
 

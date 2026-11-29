@@ -1,6 +1,6 @@
 # Price Bitcoin in Work, Not Dollars
 
-> **Private draft.** Not published, not peer reviewed, and **not investment advice**. Numbers are as of block 978,074 (late November 2026).
+> Proposal for discussion; not peer reviewed; **not investment advice**. Numbers are as of block 978,074 (late November 2026).
 
 This repo holds a research proposal and the code behind it. The idea is to measure what a bitcoin costs in the protocol's own unit, **work** (expected hashes, 2^256/(target+1) per block), instead of dollars. It also looks at what that measure can and can't say about the dollar price.
 
@@ -36,7 +36,7 @@ pip install -r requirements.txt
 | 6 | `analysis/model.py` | `results/model_results.json`: trend fit (WLS, HAC SE, 5th-percentile shift, projections) |
 | 7 | `analysis/ratchet_backtest.py` | `results/ratchet_results.json`: ratchet back-test, margins, projections, drawdown table |
 | 8 | `analysis/charts.py` | Detailed charts: `proposal/hero_detailed.png` (full event timeline, fits) and `proposal/robustness.png` |
-| 8b | `analysis/charts_simple.py` | Charts used in the short post: `proposal/hero.png`, `proposal/drawdowns.png` |
+| 8b | `analysis/charts_simple.py` | Charts for the short post: `proposal/hero_powerlaw.png` (lead, log-log), `proposal/drawdowns.png`, plus `proposal/hero.png` (linear-axis version, not used in the post) |
 | 9 | `analysis/appendix.py` | `results/appendix_*.json/csv`: dollars-per-ZH cost model (sources in `results/appendix_sources.md`) |
 | 10 | `analysis/appendix_charts.py` | `proposal/appendix_*.png` |
 | 11 | `proposal/render.py` | `proposal/post.html`. To make the PDF, print it with headless Chrome: `chrome --headless --print-to-pdf=post.pdf post.html` |

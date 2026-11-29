@@ -76,3 +76,52 @@ fig.text(0.07, 0.93, 'In every bust, work gave back far less than price', fontsi
 fig.text(0.07, 0.875, 'Largest peak-to-trough fall in each bitcoin bust', fontsize=13, color='#444')
 fig.savefig('../proposal/drawdowns.png', facecolor=BG); plt.close(fig)
 print('ok', fl, RR['today'])
+# ---------------- POWER-LAW HERO (log-log) ----------------
+d = g[g.h0 >= 105000].copy(); d['win'] = (d.hm//105000).astype(int); L = d.loc[d.groupby('win').zh.idxmin()]
+pb, pa = np.polyfit(np.log10(L.hm), np.log10(L.zh), 1)
+fig, ax = plt.subplots(figsize=(12, 7.8), dpi=160); fig.patch.set_facecolor(BG); ax.set_facecolor(BG)
+fig.subplots_adjust(left=0.1, right=0.96, top=0.84, bottom=0.15)
+for h in [210000, 420000, 630000, 840000, 1050000]:
+    ax.axvline(h, color='#d8d2c4', lw=1, zorder=0, ls='-' if h <= TIP else (0, (3, 3)))
+ax.text(210000, 2.2e-13, 'halvings', ha='left', va='bottom', fontsize=11, color='#9a917f')
+xx = np.logspace(np.log10(9e4), np.log10(1.1e6), 200)
+ax.plot(xx, 10**(pa + pb*np.log10(xx)), color='#6d6d6d', lw=1.8, ls=(0, (6, 3)), zorder=2)
+ax.plot(g.hm, g.zh, color=OR, lw=2.6, zorder=4)
+ax.plot([a for a, _, _ in rf] + [TIP], [v for _, _, v in rf] + [rf[-1][2]], color=GN, lw=2.6, zorder=3, drawstyle='steps-post')
+ax.plot(hp, ratchet_fwd(hp), color=GN, lw=2.2, ls=(0, (3, 2)), zorder=3)
+ax.scatter(L.hm, L.zh, s=60, color='white', edgecolor='#555', lw=1.6, zorder=5)
+# direct labels
+ax.text(150000, 1e-1, 'What a bitcoin cost\nin work', color=OR, fontsize=15, fontweight='bold', ha='right', va='center')
+PLX = 340000; PLLAB = (PLX, 10**(pa + pb*np.log10(PLX))/150)
+ax.text(255000, 2e-11, 'Ratchet floor', color=GN, fontsize=15, fontweight='bold', ha='left')
+ax.text(255000, 1e-11, 'lowest work per block of the prior\n~2 years ÷ reward. Never breached.', color=GN, fontsize=11.5, ha='left', va='top')
+ax.text(98000, 2e-7, 'lows of each\n105,000 blocks', color='#555', fontsize=11.5, ha='right', va='center')
+ax.annotate('', (L.hm.iloc[0]*0.97, L.zh.iloc[0]*2), xytext=(99000, 2e-7), arrowprops=dict(arrowstyle='-', color='#999', lw=.9))
+ax.scatter([TIP], [zn], s=80, color=INK, zorder=7)
+ax.annotate(f'Today: {zn:,.0f} ZH per bitcoin\nfloor: {RR["today"]["ratchet_floor_zh"]:,.0f} ZH, the closest ever', (TIP, zn), xytext=(300000, 3e3),
+            fontsize=13, ha='center', va='center', arrowprops=dict(arrowstyle='->', color='#444', lw=1.2, connectionstyle='arc3,rad=-0.15'),
+            bbox=dict(boxstyle='round,pad=.4', fc='white', ec='#bbb'))
+EVL = [(55224, 'GPU mining\n2010', (70000, 1e-5)), (218661, 'First ASIC\nchips, 2013', (190000, 1e-3)),
+       (689472, 'China bans\nmining, 2021', (560000, 1e-5)),
+       (843000, 'Runes fee spike;\nminers sell\npower to AI, 2024', (900000, 1e-8))]
+for h, lab, (tx, ty) in EVL:
+    ax.scatter([h], [zh_at(h)], s=28, color='white', edgecolor=INK, lw=1.2, zorder=6)
+    ax.annotate(lab, (h, zh_at(h)), xytext=(tx, ty), fontsize=11.5, color='#444', ha='center', va='center',
+                arrowprops=dict(arrowstyle='-', color='#999', lw=.9, shrinkA=8))
+ax.set_xscale('log'); ax.set_yscale('log'); ax.set_xlim(40000, 1.12e6); ax.set_ylim(1e-13, 1e5)
+ax.text(1.1e6, 4e4, 'power law through the lows', color='#555', fontsize=13, ha='right', va='center')
+XT = {50000: '50k\n2010', 100000: '100k\nlate 2010', 210000: '210k\n2012', 420000: '420k\n2016', 630000: '630k\n2020', 1050000: '1.05M\n2028'}
+ax.xaxis.set_major_locator(FixedLocator(list(XT))); ax.xaxis.set_minor_locator(FixedLocator([]))
+ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: XT.get(int(round(v)), '')))
+ax.yaxis.set_major_locator(FixedLocator([1e-12, 1e-8, 1e-4, 1, 1e4])); ax.yaxis.set_minor_locator(FixedLocator([]))
+ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: {1e-12: '10⁻¹²', 1e-8: '10⁻⁸', 1e-4: '10⁻⁴', 1: '1', 1e4: '10,000'}.get(v, '')))
+ax.set_ylabel('Zettahashes per bitcoin (log scale)', fontsize=13); ax.set_xlabel('Block height, log scale (approximate year)', fontsize=13)
+ax.tick_params(labelsize=12)
+for s in ['top', 'right']: ax.spines[s].set_visible(False)
+ax.grid(axis='y', color='#ebe6db', zorder=0)
+fig.text(0.1, 0.94, 'What a bitcoin costs, in work', fontsize=26, fontweight='bold', color=INK)
+fig.text(0.1, 0.895, 'Hashes the network spent per bitcoin earned, read from every block. 1 zettahash (ZH) = 10²¹ hashes.', fontsize=12.5, color='#444')
+fig.text(0.1, 0.035, 'The single power-law line fits the past lows but, tested out of sample, overshot later lows by 6–8× (see appendix). The ratchet floor is the testable rule.', fontsize=10, color='#666')
+fig.text(0.1, 0.012, 'Data: block headers 0–978,074 (mempool.space). Dashed lines are projections, not forecasts. Not investment advice.', fontsize=9.5, color='#777')
+fig.savefig('../proposal/hero_powerlaw.png', facecolor=BG); plt.close(fig)
+print('powerlaw', pa, pb, len(L))
